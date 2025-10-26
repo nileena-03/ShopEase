@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 🎨 Custom theme variables */
+:root {
+  --primary: #e11d6a; /* bright pink */
+  --accent: #1e40af;  /* indigo */
+  --muted: #f8f6f8;
+}
+
+/* 🌼 Base body styling */
+body {
+  background-color: white;
+  color: #1e293b; /* slate-800 */
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+/* 🌟 Card style (soft glow) */
+.card {
+  background-color: white;
+  border-radius: 0.75rem; /* rounded-lg */
+  box-shadow: 0 6px 20px rgba(16, 24, 40, 0.06);
+  padding: 1rem;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(16, 24, 40, 0.12);
+}
+
+/* 🔖 Badge utility */
+.badge {
+  display: inline-block;
+  font-size: 0.75rem; /* text-xs */
+  padding: 0.25rem 0.5rem; /* px-2 py-1 */
+  border-radius: 9999px; /* rounded-full */
+  background-color: #fce7f3; /* pink-100 */
+  color: #be185d; /* pink-700 */
+  font-weight: 500;
+}
+
+/* 💖 Buttons (optional, matches your theme) */
+.btn-primary {
+  background-color: var(--primary);
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem; /* py-2 px-5 */
+  border-radius: 0.5rem; /* rounded-lg */
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #be185d; /* darker pink */
+  transform: scale(1.02);
+}
+
+/* Accent button (like secondary) */
+.btn-accent {
+  background-color: var(--accent);
+  color: white;
+  font-weight: 600;
+  padding: 0.5rem 1.25rem;
+  border-radius: 0.5rem;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-accent:hover {
+  background-color: #1e3a8a;
+  transform: scale(1.02);
+}
